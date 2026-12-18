@@ -1,0 +1,14 @@
+# Dataset files
+*.parquet
+
+# Python cache
+__pycache__/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+titanic/ml
+diabetes_knn/knn
